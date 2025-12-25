@@ -1,0 +1,6 @@
+.stack-work/
+
+*.txt
+
+*Spec.hs
+!test/Spec.hs

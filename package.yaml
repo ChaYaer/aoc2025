@@ -1,0 +1,45 @@
+name:                AOC2025
+version:             0.1.0.0
+#synopsis:
+#description:
+homepage:            https://github.com/githubuser/AOC2025#readme
+license:             BSD-3-Clause
+author:              Author name here
+maintainer:          example@example.com
+copyright:           2025 Author name here
+category:            Web
+extra-source-files:
+- README.md
+- CHANGELOG.md
+
+library:
+  source-dirs: src
+
+dependencies:
+  - base >= 4.7 && < 5
+  - lens
+  - containers
+  - mtl
+
+ghc-options:
+- -Wall
+- -Wcompat
+- -Widentities
+- -Wincomplete-record-updates
+- -Wincomplete-uni-patterns
+- -Wmissing-home-modules
+- -Wpartial-fields
+- -Wredundant-constraints
+
+executables:
+  AOC2025:
+    source-dirs:      src
+    main:             Main.hs
+
+tests:
+  Spec:
+    main:             Spec.hs
+    source-dirs:      test
+    dependencies:
+     - AOC2025 
+     - hspec
